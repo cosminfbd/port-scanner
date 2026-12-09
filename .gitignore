@@ -1,0 +1,15 @@
+.idea/
+
+cmake-build-*/
+build/
+CMakeFiles/
+CMakeCache.txt
+
+*.o
+*.a
+*.so
+*.dylib
+*.exe
+
+.DS_Store
+
